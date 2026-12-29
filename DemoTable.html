@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Table Size</title>
+    <style>
+      .size-table {
+        width: 80%; /* Table takes 80% of its parent's width */
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+      .size-table th,
+      .size-table td {
+        border: 1px solid black;
+        padding: 8px;
+      }
+      .size-table th {
+        background-color: lightgreen;
+      }
+      .size-table th:nth-child(1),
+      .size-table td:nth-child(1) {
+        width: 30%; /* First column 30% width */
+      }
+      .size-table th:nth-child(2),
+      .size-table td:nth-child(2) {
+        width: 20%; /* Second column 20% width */
+      }
+      .size-table th:nth-child(3),
+      .size-table td:nth-child(3) {
+        width: 50%; /* Third column 50% width */
+      }
+      /* Specific row height */
+      .size-table tr:nth-child(2) {
+        height: 60px; /* Second data row is taller */
+      }
+      /* Max-width on cells for content control */
+      .size-table td:nth-child(3) {
+        max-width: 200px; /* Prevents long text from making the column too wide */
+        overflow: hidden; /* Hide overflowing text */
+        white-space: nowrap; /* Keep text on single line */
+        text-overflow: ellipsis;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Table Sizing Example</h2>
+    <table class="size-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Alice</td>
+          <td>30</td>
+          <td>A short Description.</td>
+        </tr>
+        <tr>
+          <td>Bob</td>
+          <td>24</td>
+          <td>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
+            animi eaque ipsa numquam a debitis, inventore dolore incidunt earum
+            aperiam eveniet officiis voluptas! Laudantium consequatur non
+            doloremque ea placeat odit libero enim, numquam sapiente minima
+            voluptatibus harum recusandae quod natus ex eveniet? Rerum neque,
+            dicta nisi debitis laudantium quae sit cupiditate odio laborum
+            soluta eveniet molestias quos culpa quod non harum officiis,
+            molestiae nobis. Facilis quae libero soluta dolor eaque laboriosam
+            et odit perferendis possimus nostrum velit ea eos obcaecati iure,
+            autem repudiandae doloremque totam iste. Ratione, voluptatibus nisi,
+            inventore quaerat fuga sint facere aliquam, officia adipisci omnis
+            iusto. Labore eligendi cumque optio architecto quia distinctio
+            minima facilis in accusantium placeat voluptate eos itaque
+            temporibus quos laudantium, maxime est dolorum? Similique, adipisci
+            quae! Sapiente, cumque! Facilis tempora, unde magni quo, accusantium
+            harum et praesentium natus modi id ut sint? Doloremque iure minima
+            labore error esse est, porro optio impedit possimus ut fuga iste
+            velit nisi praesentium nesciunt. Maxime, laboriosam tempora sequi
+            repudiandae commodi consectetur amet fuga iusto at voluptate
+            incidunt non unde iure delectus veniam ad tempore reprehenderit
+            autem? Dolor ullam perferendis aliquam aspernatur qui distinctio,
+            vel dicta ipsam cum molestiae animi assumenda porro. Qui molestiae
+            corrupti magnam perferendis? Blanditiis praesentium tempora
+            officiis! Veritatis reprehenderit maxime, dolore sit aut deserunt
+            eos veniam esse itaque quos saepe nulla maiores officia repudiandae,
+            harum odio! Est vero aut, soluta voluptatem dicta nemo eum culpa.
+            Nesciunt cumque, necessitatibus enim omnis inventore harum quis
+            numquam veritatis beatae neque temporibus suscipit doloremque
+            dignissimos esse accusamus? Nostrum enim numquam reiciendis magni,
+natus rem in iusto fugit cum nihil esse dolorum quisquam ea
+            cupiditate veritatis tempora, sint rerum sit, incidunt quam illo ab
+            perspiciatis quis! Nemo, in maxime quisquam ipsum exercitationem
+            sapiente ipsam quis nihil. Atque repudiandae autem, porro, inventore
+            accusantium temporibus nihil non quis quo voluptatum rem! Temporibus
+            vero sequi nihil, sapiente veniam laudantium ad, molestiae
+            reprehenderit quidem optio corrupti! Et tempora voluptas eveniet
+            porro, aliquam perferendis corrupti tempore, doloremque nobis
+            pariatur blanditiis. Aspernatur odit, nulla commodi est eius
+            consectetur, facilis ipsum quam rerum error consequuntur sapiente
+            mollitia veniam maiores neque reprehenderit aliquam nam accusamus.
+            Commodi impedit odio cumque minus quasi quas odit fuga error unde
+            quos, itaque ipsa nemo nesciunt maxime eveniet provident rem
+            reiciendis, maiores consequuntur accusamus. Provident dolor neque,
+            vel dolore voluptates maxime odit harum eos commodi, hic, totam
+            magni iusto aperiam nesciunt! Similique totam, eius ullam soluta
+            quos quis quisquam accusantium facere temporibus sapiente iusto
+            mollitia cupiditate sequi veniam explicabo quaerat, voluptatibus
+            ipsam aliquid quo maiores ducimus dolorum. Blanditiis hic modi ipsa
+            eaque cumque voluptas illo porro ipsam minima officia, doloremque
+            quia! Nostrum molestiae veniam magni laborum. Voluptate sequi porro
+            culpa, rerum sint ullam adipisci voluptas corporis facere maiores.
+            Repellendus odio sit, placeat dicta natus dolor magnam mollitia rem.
+            Dicta, saepe quas ipsam soluta quod est adipisci excepturi
+            consequatur. Laborum vitae repellendus aliquam facilis dolorem
+            tempora, consequuntur quo! Aliquid, possimus ipsum quasi harum
+            voluptatem dolorem cum natus at illum laboriosam aperiam. Nostrum
+            aliquam blanditiis suscipit illo magnam error! Sed dignissimos odit
+            minus dolorem.
+          </td>
+        </tr>
+        <tr>
+          <td>Charlie</td>
+          <td>35</td>
+          <td>Another Short Description</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

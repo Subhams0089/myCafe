@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Table Padding & Spacing (CSS)</title>
+    <style>
+        .padded-table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+
+        }
+        .padded-table th,.padded-table td{
+            border: 1px solid #a0a0a0;
+            padding:12px 15px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h2>Table Padding and Spacing Examples</h2>
+    <h3>Table with Custom Padding (Collapsed Borders)</h3>
+<table class="padded-table">
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Price</th>
+            <th>Availability</th>
+
+        </tr>
+    </thead>
+<tbody>
+    <tr>
+        <td>Coffee Maker</td>
+        <td>$90</td>
+        <td>In Stock</td>
+    </tr>
+    <tr>
+        <td>Blender</td>
+        <td>$50</td>
+        <td>Low Stock</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
